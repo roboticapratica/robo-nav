@@ -1,7 +1,7 @@
 /**
   Robô NAV L293D (desvia obstáculos)
   @author Professor José de Assis
-  @version 1.2
+  @version 1.0
   @link https://github.com/roboticapratica/robo-nav
 
   @see
