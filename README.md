@@ -18,7 +18,7 @@ Não precisa começar diretamente pela bancada. Você pode explorar o circuito, 
 
 [![Robô NAV - Versão L293D](img/tinkercad.png)](https://www.tinkercad.com/things/700iF4M9QNX-robo-nav-l293n)
 
-## 📚 Manual de montagem – passo a passo
+## 📚 Manual de montagem - passo a passo
 
 **Quer construir seu próprio Robô NAV?**
 
